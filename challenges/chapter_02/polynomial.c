@@ -8,7 +8,7 @@ int main(void)
     printf("Enter 'X': ");
     scanf("%d", &x);
 
-    polynomial = (3 * (x * x * x * x * x)) + (2 * (x * x * x * x)) - (5 * (x * x * x)) - (x * x) + (7 * x) - 6;
+    polynomial = (((((3 * x) + 2) * (x - 5)) * (x - 1)) * (x + 7)) * (x - 6);
 
     printf("The Polynomial for %d is %.2f\n", x, polynomial);
 
